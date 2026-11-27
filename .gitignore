@@ -4,5 +4,7 @@
 *.pyd
 *.pyw
 *.pyz
+*.aup4
 
 *.wav
+!message_ivan.wav

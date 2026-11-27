@@ -5,3 +5,5 @@
 *.pyw
 *.pyz
 .DS_Store
+
+*.aup4
